@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202644">
+  <title>Transaction Graph Risk</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <header class="top">
+    <a class="brand" href="#investigate"><span class="mark" aria-hidden="true">⌁</span>Transaction Graph Risk</a>
+    <nav aria-label="Workspace">
+      <a href="#investigate" data-view="investigate">Investigate</a>
+      <a href="#research" data-view="research">Research</a>
+    </nav>
+    <span class="replay"><i></i> Elliptic historical replay</span>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="page-head">
+      <div><p class="overline" id="page-context">TRANSACTION INTELLIGENCE</p><h1 id="page-title">Investigation desk</h1></div>
+      <div class="page-meta" id="page-meta">Loading run…</div>
+    </div>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <section id="investigate" class="workspace" aria-label="Investigation desk">
+      <section class="panel queue">
+        <div class="panel-head"><div><h2>Review queue</h2><p id="queue-count">Loading replay</p></div></div>
+        <div class="queue-controls">
+          <label for="step">Timestep</label><select id="step"><option value="">All test steps</option></select>
+          <label for="scope">Queue view</label><select id="scope">
+            <option value="">All scored</option><option value="connected">Connected reviews</option>
+          </select>
+          <form id="lookup"><label for="tx">Transaction ID</label><div><input id="tx" inputmode="numeric" pattern="[0-9]+" placeholder="Find an ID" required><button>Find</button></div></form>
+        </div>
+        <div class="queue-scroll">
+          <table aria-label="Ranked transactions"><thead><tr><th>Transaction</th><th>Step</th><th>Score</th></tr></thead>
+            <tbody id="queue-body"></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="panel topology">
+        <div class="panel-head"><div><h2>Money flow</h2><p id="graph-caption">Directed transaction connections</p></div>
+          <label class="depth">Hops <select id="depth"><option value="1">1</option><option value="2">2</option></select></label></div>
+        <div id="graph" class="graph" role="group" aria-label="Transaction connection diagram"></div>
+        <div class="legend"><span><i class="anchor"></i> Anchor</span><span><i class="review"></i> Review</span><span><i class="connected"></i> Connected</span><span>→ Money flow</span></div>
+        <div class="relations"><h3>Visible relationships</h3><ul id="relations"></ul></div>
+      </section>
+      <section class="panel inspector" aria-labelledby="inspector-title">
+        <div class="panel-head"><div><h2 id="inspector-title">Evidence inspector</h2><p id="evidence-src">Select a transaction</p></div></div>
+        <div class="inspect-body" id="selected-record" aria-live="polite"></div>
+        <div class="assistant">
+          <h3>Evidence assistant</h3>
+          <p>Summarize source records with local Qwen.</p>
+          <form id="ask">
+            <label for="intent">Investigation task</label>
+            <select id="intent">
+              <option value="summary">Summarize this transaction</option>
+              <option value="incoming">Inspect incoming money flow</option>
+              <option value="comparison">Compare connected risk</option>
+              <option value="timeline">Summarize time window</option>
+            </select>
+            <button class="primary" id="ask-button" disabled>Retrieve evidence</button>
+          </form>
+          <div id="answer" role="status"></div>
+        </div>
+      </section>
+    </section>
+    <section id="research" aria-label="Research evaluation" hidden></section>
+  </main>
+  <footer>Transaction Graph Risk <span>Human review · Bitcoin transaction research</span></footer>
+</body>
+</html>

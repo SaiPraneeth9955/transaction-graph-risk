@@ -1,0 +1,18 @@
+{
+  "raw_csv_checked_cases": 16,
+  "scored_labeled_test_rows": 16670,
+  "same_or_earlier_edges": 234355,
+  "later_sender_edges": 0,
+  "average_precision": 0.7467468146572172,
+  "brier": 0.036264852749531326,
+  "confusion": [
+    [
+      15489,
+      98
+    ],
+    [
+      391,
+      692
+    ]
+  ]
+}

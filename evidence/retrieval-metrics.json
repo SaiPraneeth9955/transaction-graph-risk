@@ -1,0 +1,193 @@
+{
+  "k": 5,
+  "cases": 16,
+  "lexical_recall": 0.7395833333333334,
+  "graph_recall": 1.0,
+  "lexical_median_ms": 0.27150000005349284,
+  "graph_median_ms": 0.6716500001857639,
+  "rows": [
+    {
+      "intent": "incoming",
+      "step": 35,
+      "lexical_recall": 0.5,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.19700000029843068,
+      "graph_ms": 0.473200000669749,
+      "answer": {
+        "mode": "ollama",
+        "elapsed_ms": 9997.5,
+        "input_tokens": 209,
+        "output_tokens": 33,
+        "facts": 3,
+        "resolving_facts": 3,
+        "reference_edge_recall": 1.0
+      }
+    },
+    {
+      "intent": "comparison",
+      "step": 35,
+      "lexical_recall": 1.0,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.2629000000524684,
+      "graph_ms": 0.5629000006592833,
+      "answer": {
+        "mode": "ollama",
+        "elapsed_ms": 1902.4,
+        "input_tokens": 339,
+        "output_tokens": 50,
+        "facts": 5,
+        "resolving_facts": 5,
+        "reference_edge_recall": 1.0
+      }
+    },
+    {
+      "intent": "incoming",
+      "step": 37,
+      "lexical_recall": 0.5,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.7959000004120753,
+      "graph_ms": 0.7992000000740518,
+      "answer": {
+        "mode": "ollama",
+        "elapsed_ms": 1350.1,
+        "input_tokens": 209,
+        "output_tokens": 33,
+        "facts": 3,
+        "resolving_facts": 3,
+        "reference_edge_recall": 1.0
+      }
+    },
+    {
+      "intent": "comparison",
+      "step": 37,
+      "lexical_recall": 1.0,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.2844000000550295,
+      "graph_ms": 0.6030000004102476,
+      "answer": {
+        "mode": "ollama",
+        "elapsed_ms": 1911.8,
+        "input_tokens": 338,
+        "output_tokens": 50,
+        "facts": 5,
+        "resolving_facts": 5,
+        "reference_edge_recall": 1.0
+      }
+    },
+    {
+      "intent": "incoming",
+      "step": 39,
+      "lexical_recall": 0.5,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.15080000048328657,
+      "graph_ms": 0.9810000001380104,
+      "answer": {
+        "mode": "ollama",
+        "elapsed_ms": 1396.6,
+        "input_tokens": 213,
+        "output_tokens": 34,
+        "facts": 3,
+        "resolving_facts": 3,
+        "reference_edge_recall": 1.0
+      }
+    },
+    {
+      "intent": "comparison",
+      "step": 39,
+      "lexical_recall": 1.0,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.2801000000545173,
+      "graph_ms": 0.5485000001499429,
+      "answer": {
+        "mode": "ollama",
+        "elapsed_ms": 2029.5,
+        "input_tokens": 347,
+        "output_tokens": 52,
+        "facts": 5,
+        "resolving_facts": 5,
+        "reference_edge_recall": 1.0
+      }
+    },
+    {
+      "intent": "incoming",
+      "step": 41,
+      "lexical_recall": 0.5,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.11349999931553612,
+      "graph_ms": 0.7369999993898091
+    },
+    {
+      "intent": "comparison",
+      "step": 41,
+      "lexical_recall": 1.0,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.29489999997167615,
+      "graph_ms": 0.543199999810895
+    },
+    {
+      "intent": "incoming",
+      "step": 43,
+      "lexical_recall": 0.5,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.1202000003104331,
+      "graph_ms": 0.6706000003759982
+    },
+    {
+      "intent": "comparison",
+      "step": 43,
+      "lexical_recall": 1.0,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.2897000003940775,
+      "graph_ms": 0.531300000147894
+    },
+    {
+      "intent": "incoming",
+      "step": 45,
+      "lexical_recall": 0.3333333333333333,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.24570000005041948,
+      "graph_ms": 1.263900000594731
+    },
+    {
+      "intent": "comparison",
+      "step": 45,
+      "lexical_recall": 1.0,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.3204000004188856,
+      "graph_ms": 0.6951000004846719
+    },
+    {
+      "intent": "incoming",
+      "step": 47,
+      "lexical_recall": 0.5,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.19290000000182772,
+      "graph_ms": 1.9945999993069563
+    },
+    {
+      "intent": "comparison",
+      "step": 47,
+      "lexical_recall": 1.0,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.4122000000279513,
+      "graph_ms": 0.563799999326875
+    },
+    {
+      "intent": "incoming",
+      "step": 49,
+      "lexical_recall": 0.5,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.2077999997709412,
+      "graph_ms": 0.7966000002852525
+    },
+    {
+      "intent": "comparison",
+      "step": 49,
+      "lexical_recall": 1.0,
+      "graph_recall": 1.0,
+      "lexical_ms": 0.3272000003562425,
+      "graph_ms": 0.6726999999955297
+    }
+  ],
+  "cases_sha256": "1a6f0a15bb44e40c27f5a79b884a7426ba295aab491ea5d522078f7d1b3ca757"
+}
