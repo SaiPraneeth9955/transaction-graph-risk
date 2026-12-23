@@ -69,6 +69,9 @@ async function recordDemo(context) {
   await pause(3500);
   await page.getByRole("link", {name:"Research"}).click();
   await page.getByRole("heading", {name:"Research evaluation"}).waitFor();
+  if (process.env.RISK_VERIFY_REPLAY) {
+    await page.getByRole("heading", {name:"Sequential review allocation"}).scrollIntoViewIfNeeded();
+  }
   await pause(4400);
   await cdp.send("Page.stopScreencast");
   await Promise.all(pending);
@@ -143,6 +146,11 @@ try {
   const wideAudit = summarizeAxe(await new AxeBuilder({page}).analyze());
   await page.getByRole("link", {name:"Research"}).click();
   await page.getByRole("heading", {name:"Research evaluation"}).waitFor();
+  if (process.env.RISK_VERIFY_REPLAY) {
+    await page.getByRole("heading", {name:"Sequential review allocation"}).waitFor();
+    await page.getByRole("heading", {name:"Streaming inference benchmark"}).waitFor();
+    await page.getByRole("heading", {name:"Distribution monitoring"}).waitFor();
+  }
   await page.screenshot({path:join(output, "research.png"), fullPage:true});
   const researchAudit = summarizeAxe(await new AxeBuilder({page}).analyze());
   assert.deepEqual(errors, []);
@@ -178,6 +186,9 @@ try {
   const mobileAudit = summarizeAxe(await new AxeBuilder({page:narrowPage}).analyze());
   await narrowPage.getByRole("link", {name:"Research"}).tap();
   await narrowPage.getByRole("heading", {name:"Research evaluation"}).waitFor();
+  if (process.env.RISK_VERIFY_REPLAY) {
+    await narrowPage.getByRole("heading", {name:"Streaming inference benchmark"}).waitFor();
+  }
   assert.equal((await responsive(narrowPage)).document, layout.viewport);
   await narrowPage.screenshot({path:join(output,"research-mobile.png"), fullPage:true});
   await mobile.close();

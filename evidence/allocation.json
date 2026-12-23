@@ -1,0 +1,314 @@
+[
+  {
+    "seed": 17,
+    "epoch": 4,
+    "curve": [
+      {
+        "epoch": 1,
+        "train_reward": -1459.75,
+        "validation_reward": -78.5
+      },
+      {
+        "epoch": 2,
+        "train_reward": -1308.25,
+        "validation_reward": -72.5
+      },
+      {
+        "epoch": 3,
+        "train_reward": -1321.0,
+        "validation_reward": -49.0
+      },
+      {
+        "epoch": 4,
+        "train_reward": -1252.75,
+        "validation_reward": -20.25
+      },
+      {
+        "epoch": 5,
+        "train_reward": -875.5,
+        "validation_reward": -44.25
+      },
+      {
+        "epoch": 6,
+        "train_reward": -819.25,
+        "validation_reward": -46.75
+      },
+      {
+        "epoch": 7,
+        "train_reward": -864.25,
+        "validation_reward": -246.0
+      },
+      {
+        "epoch": 8,
+        "train_reward": -760.0,
+        "validation_reward": -115.5
+      },
+      {
+        "epoch": 9,
+        "train_reward": -844.75,
+        "validation_reward": -46.75
+      },
+      {
+        "epoch": 10,
+        "train_reward": -815.5,
+        "validation_reward": -60.5
+      },
+      {
+        "epoch": 11,
+        "train_reward": -441.25,
+        "validation_reward": -112.5
+      },
+      {
+        "epoch": 12,
+        "train_reward": -454.75,
+        "validation_reward": -146.75
+      }
+    ],
+    "test": {
+      "q": {
+        "reward": -229.5,
+        "true_positives": 8,
+        "false_positives": 84,
+        "unknown_reviews": 742,
+        "budget": 3369,
+        "recall": 0.007386888273314866,
+        "utilization": 0.2475512021371327
+      },
+      "random": {
+        "reward": -1154.25,
+        "true_positives": 50,
+        "false_positives": 766,
+        "unknown_reviews": 2553,
+        "budget": 3369,
+        "recall": 0.046168051708217916,
+        "utilization": 1.0
+      },
+      "threshold": {
+        "reward": 1915.75,
+        "true_positives": 521,
+        "false_positives": 79,
+        "unknown_reviews": 2441,
+        "budget": 3369,
+        "recall": 0.48107109879963067,
+        "utilization": 0.9026417334520629
+      },
+      "greedy": {
+        "reward": 2502.75,
+        "true_positives": 649,
+        "false_positives": 83,
+        "unknown_reviews": 2637,
+        "budget": 3369,
+        "recall": 0.5992613111726686,
+        "utilization": 1.0
+      }
+    }
+  },
+  {
+    "seed": 29,
+    "epoch": 9,
+    "curve": [
+      {
+        "epoch": 1,
+        "train_reward": -1447.75,
+        "validation_reward": -52.75
+      },
+      {
+        "epoch": 2,
+        "train_reward": -1332.25,
+        "validation_reward": -65.75
+      },
+      {
+        "epoch": 3,
+        "train_reward": -1307.5,
+        "validation_reward": -67.0
+      },
+      {
+        "epoch": 4,
+        "train_reward": -1276.0,
+        "validation_reward": -125.0
+      },
+      {
+        "epoch": 5,
+        "train_reward": -946.0,
+        "validation_reward": -90.5
+      },
+      {
+        "epoch": 6,
+        "train_reward": -875.5,
+        "validation_reward": -174.75
+      },
+      {
+        "epoch": 7,
+        "train_reward": -749.5,
+        "validation_reward": -92.0
+      },
+      {
+        "epoch": 8,
+        "train_reward": -716.5,
+        "validation_reward": -117.5
+      },
+      {
+        "epoch": 9,
+        "train_reward": -649.75,
+        "validation_reward": -40.5
+      },
+      {
+        "epoch": 10,
+        "train_reward": -717.25,
+        "validation_reward": -129.5
+      },
+      {
+        "epoch": 11,
+        "train_reward": -406.0,
+        "validation_reward": -171.25
+      },
+      {
+        "epoch": 12,
+        "train_reward": -523.75,
+        "validation_reward": -153.0
+      }
+    ],
+    "test": {
+      "q": {
+        "reward": -232.5,
+        "true_positives": 8,
+        "false_positives": 88,
+        "unknown_reviews": 738,
+        "budget": 3369,
+        "recall": 0.007386888273314866,
+        "utilization": 0.2475512021371327
+      },
+      "random": {
+        "reward": -1144.5,
+        "true_positives": 55,
+        "false_positives": 788,
+        "unknown_reviews": 2526,
+        "budget": 3369,
+        "recall": 0.050784856879039705,
+        "utilization": 1.0
+      },
+      "threshold": {
+        "reward": 1915.75,
+        "true_positives": 521,
+        "false_positives": 79,
+        "unknown_reviews": 2441,
+        "budget": 3369,
+        "recall": 0.48107109879963067,
+        "utilization": 0.9026417334520629
+      },
+      "greedy": {
+        "reward": 2502.75,
+        "true_positives": 649,
+        "false_positives": 83,
+        "unknown_reviews": 2637,
+        "budget": 3369,
+        "recall": 0.5992613111726686,
+        "utilization": 1.0
+      }
+    }
+  },
+  {
+    "seed": 43,
+    "epoch": 1,
+    "curve": [
+      {
+        "epoch": 1,
+        "train_reward": -1435.0,
+        "validation_reward": 0
+      },
+      {
+        "epoch": 2,
+        "train_reward": -1444.75,
+        "validation_reward": -48.5
+      },
+      {
+        "epoch": 3,
+        "train_reward": -1492.0,
+        "validation_reward": -106.0
+      },
+      {
+        "epoch": 4,
+        "train_reward": -1268.5,
+        "validation_reward": -48.5
+      },
+      {
+        "epoch": 5,
+        "train_reward": -1063.0,
+        "validation_reward": -79.0
+      },
+      {
+        "epoch": 6,
+        "train_reward": -947.5,
+        "validation_reward": -221.0
+      },
+      {
+        "epoch": 7,
+        "train_reward": -940.0,
+        "validation_reward": -181.25
+      },
+      {
+        "epoch": 8,
+        "train_reward": -711.25,
+        "validation_reward": -85.5
+      },
+      {
+        "epoch": 9,
+        "train_reward": -590.5,
+        "validation_reward": -88.75
+      },
+      {
+        "epoch": 10,
+        "train_reward": -328.0,
+        "validation_reward": -93.25
+      },
+      {
+        "epoch": 11,
+        "train_reward": -402.75,
+        "validation_reward": -155.5
+      },
+      {
+        "epoch": 12,
+        "train_reward": -343.25,
+        "validation_reward": -188.5
+      }
+    ],
+    "test": {
+      "q": {
+        "reward": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "unknown_reviews": 0,
+        "budget": 3369,
+        "recall": 0.0,
+        "utilization": 0.0
+      },
+      "random": {
+        "reward": -1149.75,
+        "true_positives": 59,
+        "false_positives": 823,
+        "unknown_reviews": 2487,
+        "budget": 3369,
+        "recall": 0.05447830101569714,
+        "utilization": 1.0
+      },
+      "threshold": {
+        "reward": 1915.75,
+        "true_positives": 521,
+        "false_positives": 79,
+        "unknown_reviews": 2441,
+        "budget": 3369,
+        "recall": 0.48107109879963067,
+        "utilization": 0.9026417334520629
+      },
+      "greedy": {
+        "reward": 2502.75,
+        "true_positives": 649,
+        "false_positives": 83,
+        "unknown_reviews": 2637,
+        "budget": 3369,
+        "recall": 0.5992613111726686,
+        "utilization": 1.0
+      }
+    }
+  }
+]

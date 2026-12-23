@@ -46,6 +46,13 @@ def create_app(run=Path("runs/elliptic")):
         ready()
         return json.loads((run / "metrics.json").read_text())
 
+    @app.get("/api/replay-study")
+    def replay_study():
+        directory = run / "stream"
+        return {key: json.loads(path.read_text()) if path.is_file() else None
+                for key, path in {"stream": directory / "metrics.json",
+                                  "allocation": directory / "allocation.json"}.items()}
+
     @app.get("/api/queue")
     def queue(limit: int = Query(15, ge=1, le=100), step: int | None = Query(None, ge=35, le=49),
               connected: bool = False):

@@ -10,6 +10,12 @@ A local research workstation for ranking and investigating illicit-transaction r
 
 ## Dataset and methodology
 
+The [replay extension](docs/replay-extension.md) adds sequential review allocation and bounded
+streaming inference to the Research workspace. On the previously examined test period, greedy
+ranking recalled 59.9% of known illicit cases versus 0.49% for Q-learning. Full paced streaming
+replayed all 203,769 transactions at 3,480 rows/s with 32.5 ms p99 enqueue-to-commit latency.
+Both results come from local historical simulation.
+
 The [official Elliptic release](https://www.kaggle.com/datasets/ellipticco/elliptic-data-set) contains 203,769 transactions and 234,355 directed money-flow edges. The checksum-verified acquisition command downloads the release from its publisher. The repository distributes aggregate findings and research-view media. The full recording contains transaction-level evidence and remains local alongside the archive and checkpoints. [Dataset card and license](docs/dataset-card.md)
 
 Train on timesteps 1–28, select and calibrate on 29–34, and evaluate on 35–49. Models exclude timestep and publisher-supplied neighborhood aggregates from their inputs. The graph adds incoming neighbor features visible at timestep close. Unknown labels contribute context only. Same-timestep order and point-in-time availability of all original features cannot be verified.

@@ -1,0 +1,71 @@
+{
+  "browser": "159.0.8154.113",
+  "playwright": "1.65.2",
+  "viewport": {
+    "desktop": [
+      1440,
+      900
+    ],
+    "mobile": [
+      390,
+      844
+    ]
+  },
+  "keyboard": true,
+  "answer": "qwen3:4b · 22392 ms",
+  "layout": {
+    "viewport": 390,
+    "document": 390,
+    "reducedMotion": true
+  },
+  "errors": [],
+  "wideAudit": {
+    "passes": 50,
+    "violations": []
+  },
+  "mobileAudit": {
+    "passes": 49,
+    "violations": []
+  },
+  "researchAudit": {
+    "passes": 41,
+    "violations": []
+  },
+  "timings": [
+    {
+      "load_ms": 48.40000000037253,
+      "dom_ms": 46.19999999925494,
+      "bytes": 0,
+      "record_ready_ms": 921.9054000000033
+    },
+    {
+      "load_ms": 58.80000000074506,
+      "dom_ms": 56.40000000037253,
+      "bytes": 0,
+      "record_ready_ms": 190.153999999995
+    },
+    {
+      "load_ms": 66.69999999925494,
+      "dom_ms": 63.40000000037253,
+      "bytes": 0,
+      "record_ready_ms": 294.31670000000304
+    },
+    {
+      "load_ms": 78.59999999962747,
+      "dom_ms": 75,
+      "bytes": 0,
+      "record_ready_ms": 213.99779999999737
+    },
+    {
+      "load_ms": 75.29999999888241,
+      "dom_ms": 71.89999999850988,
+      "bytes": 0,
+      "record_ready_ms": 210.80570000000444
+    }
+  ],
+  "cpuNodes": 62,
+  "demo": {
+    "frames": 11,
+    "answer": "qwen3:4b · 4618 ms"
+  }
+}

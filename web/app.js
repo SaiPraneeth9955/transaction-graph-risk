@@ -306,6 +306,61 @@ function renderResearch() {
   byId("research").replaceChildren(panel, grid);
 }
 
+function replayTable(title, caption, columns, values) {
+  const panel = element("section", null, {class:"panel"});
+  const heading = element("div", null, {class:"panel-head"});
+  const label = element("div", null);
+  label.append(element("h2", title), element("p", caption));
+  heading.append(label);
+  const scroll = element("div", null, {class:"table-scroll", tabindex:"0",
+    role:"region", "aria-label":title});
+  const table = element("table", null, {class:"research-table", "aria-label":title});
+  const head = element("thead", null);
+  const row = element("tr", null);
+  columns.forEach((name) => row.append(element("th", name, {scope:"col"})));
+  head.append(row);
+  const body = element("tbody", null);
+  values.forEach((values) => {
+    const line = element("tr", null);
+    values.forEach((value) => line.append(element("td", value)));
+    body.append(line);
+  });
+  table.append(head, body);
+  scroll.append(table);
+  panel.append(heading, scroll);
+  return panel;
+}
+
+async function renderReplayStudy() {
+  const {stream, allocation} = await api("replay-study");
+  const research = byId("research");
+  if (allocation?.length) {
+    const rows = ["q","random","threshold","greedy"].map((policy, index) => {
+      const runs = allocation.map((r) => r.test[policy]);
+      const avg = (key) => runs.reduce((sum,r) => sum+r[key],0)/runs.length;
+      return [["Q-learning","Random","Fixed threshold","Greedy ranking"][index],
+        avg("reward").toFixed(1), percent(avg("recall")), percent(avg("utilization")),
+        avg("false_positives").toFixed(1)];
+    });
+    research.append(replayTable("Sequential review allocation",
+      "Retrospective test · three-seed means · same 5% per-snapshot cap",
+      ["Policy","Reward","Illicit recall","Utilization","False positives"], rows));
+  }
+  if (stream?.length) {
+    research.append(replayTable("Streaming inference benchmark",
+      "Local snapshot replay · enqueue-to-commit latency",
+      ["Workload","Batch","Rows/s","p50 ms","p95 ms","p99 ms","Peak MiB","Backlog","Failures"],
+      stream.map((r,i) => [i+1,r.batch_size,Math.round(r.throughput),
+        ...r.latency_ms_p50_p95_p99.map(x => x.toFixed(1)),
+        Math.round(r.peak_rss_bytes/1048576),r.backlog_max_batches,r.failure_count])));
+    const monitoring = stream.at(-1).monitoring;
+    research.append(replayTable("Distribution monitoring", "Population Stability Index vs. steps 1–28",
+      ["Step","Risk score PSI","Local feature 0 PSI"],
+      Object.entries(monitoring).filter(([step]) => Number(step)>=35)
+        .map(([step, row]) => [step,...row.psi_score_feature0.map(metric)])));
+  }
+}
+
 function route() {
   const research = location.hash === "#research";
   byId("research").hidden = !research;
@@ -334,6 +389,7 @@ try {
   run = await api("metrics");
   byId("page-meta").textContent = "TEST 35–49  /  " + run.models.find((m) => m.key === run.selected_model).name;
   renderResearch();
+  void renderReplayStudy().catch(() => {});
   await loadQueue();
 } catch (error) {
   notice(error.message);
