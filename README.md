@@ -4,6 +4,26 @@ A local research workstation for ranking and investigating illicit-transaction r
 
 **Measured on 16,670 labeled held-out transactions:** graph-enhanced boosted trees achieved **0.747 average precision, 0.920 ROC AUC, and 0.739 F1**. They recovered **64.2%** of known illicit transactions at a **5%** labeled review budget. At step 43, average precision fell to **0.039** and threshold recall fell to **zero**. This is historical research replay for human investigation.
 
+![Research workspace with model comparison, calibration and temporal performance](evidence/research-desktop.png)
+
+[Mobile screenshot](evidence/research-mobile.png) · [Research excerpt from the recorded demo](evidence/research-demo.mp4) · [Full research report](docs/research.md)
+
+## Dataset and methodology
+
+The [official Elliptic release](https://www.kaggle.com/datasets/ellipticco/elliptic-data-set) contains 203,769 transactions and 234,355 directed money-flow edges. The checksum-verified acquisition command downloads the release from its publisher. The repository distributes aggregate findings and research-view media. The full recording contains transaction-level evidence and remains local alongside the archive and checkpoints. [Dataset card and license](docs/dataset-card.md)
+
+Train on timesteps 1–28, select and calibrate on 29–34, and evaluate on 35–49. Models exclude timestep and publisher-supplied neighborhood aggregates from their inputs. The graph adds incoming neighbor features visible at timestep close. Unknown labels contribute context only. Same-timestep order and point-in-time availability of all original features cannot be verified.
+
+| Model, seed 17 | Held-out AP | Held-out F1 |
+| --- | ---: | ---: |
+| Logistic regression | 0.205 | 0.322 |
+| Boosted trees | 0.739 | 0.706 |
+| Boosted trees + graph | 0.747 | 0.739 |
+| MLP | 0.478 | 0.388 |
+| GraphSAGE | 0.557 | 0.501 |
+
+Step 43 exposes a failure under temporal shift. The experiment cannot establish its cause. The [release audit](docs/release-audit.md) records the tested split and information-flow assumptions.
+
 ## Quick start
 
 Use Python 3.12 and a CPU installation of PyTorch. No API key, Docker, or cloud service is required.
